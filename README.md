@@ -5,7 +5,8 @@ This project is a SQL-based data analysis of a simulated Online Book Store datab
 The dataset consists of 3 CSV files representing books, customers, and orders, which are loaded into SQL tables and analyzed using a variety of queries.
 
 #**🗂️ Database Schema**
-The project uses 3 interrelated tables:
+
+#The project uses 3 interrelated tables:
    1. Books.csv - Book_ID, Title, Author, Genre, Price, Stock, Published Year
    2. Customers.csv - Customer_ID, Name, City, Country
    3. Orders.csv - Book_ID, Customer_ID, Quantity, Total Amount, Order Date
